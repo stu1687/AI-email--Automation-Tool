@@ -1,0 +1,6 @@
+imapclient==3.0.1
+python-dotenv==1.0.1
+anthropic==0.34.2
+pyzmail36==1.0.5
+tenacity==9.0.0
+structlog==24.4.0
